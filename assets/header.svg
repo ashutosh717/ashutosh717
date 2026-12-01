@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f19" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5eead4" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#a78bfa" />
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#5eead4" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="280" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="280" rx="16" fill="url(#grid)" />
+
+  <!-- Subtle top accent bar -->
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#accentGrad)" />
+
+  <!-- Decorative RF / Battery Waveform on right -->
+  <path d="M 760 190 Q 800 110, 840 190 T 920 190 T 1000 190 T 1080 190 T 1160 190"
+        fill="none" stroke="url(#accentGrad)" stroke-width="2.5" opacity="0.35" />
+  <path d="M 760 190 Q 800 110, 840 190 T 920 190 T 1000 190 T 1080 190 T 1160 190 L 1160 280 L 760 280 Z"
+        fill="url(#glowGrad)" opacity="0.3" />
+
+  <!-- Decorative nodes -->
+  <circle cx="840" cy="190" r="4" fill="#5eead4" opacity="0.7" />
+  <circle cx="920" cy="190" r="4" fill="#38bdf8" opacity="0.7" />
+  <circle cx="1000" cy="190" r="4" fill="#a78bfa" opacity="0.7" />
+  <circle cx="1080" cy="190" r="4" fill="#5eead4" opacity="0.7" />
+
+  <!-- Status Pill -->
+  <rect x="64" y="54" width="248" height="28" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1" />
+  <circle cx="82" cy="68" r="5" fill="#5eead4" />
+  <text x="96" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#cbd5e1" letter-spacing="0.5">
+    THINKCLOCK · SYSTEMS &amp; ML
+  </text>
+
+  <!-- Main Name -->
+  <text x="64" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#f8fafc" letter-spacing="-1">
+    Ashutosh
+  </text>
+
+  <!-- Accent underline -->
+  <rect x="64" y="154" width="120" height="4" rx="2" fill="url(#accentGrad)" />
+
+  <!-- Subtitle -->
+  <text x="64" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#94a3b8">
+    Battery Intelligence · ML Systems · Hardware, DAQ &amp; RF Engineering
+  </text>
+
+  <!-- Bottom tags -->
+  <text x="64" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#5eead4">
+    Cell Analytics
+  </text>
+  <text x="178" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#475569">
+    •
+  </text>
+  <text x="198" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#38bdf8">
+    Embedded &amp; SDR
+  </text>
+  <text x="326" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#475569">
+    •
+  </text>
+  <text x="346" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#a78bfa">
+    Encrypted Protocols
+  </text>
+  <text x="514" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#475569">
+    •
+  </text>
+  <text x="534" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#cbd5e1">
+    Full-Stack Tooling
+  </text>
+</svg>

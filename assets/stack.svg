@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="230" rx="14" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5" />
+
+  <!-- Column 1: Languages -->
+  <text x="36" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#5eead4" letter-spacing="1.2">LANGUAGES</text>
+  <rect x="36" y="58" width="90" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="81" y="78" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">Python</text>
+
+  <rect x="136" y="58" width="110" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="191" y="78" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">JavaScript</text>
+
+  <rect x="36" y="98" width="100" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="86" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">C / C++</text>
+
+  <rect x="146" y="98" width="100" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="196" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">PowerShell</text>
+
+  <rect x="36" y="138" width="90" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="81" y="158" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">SQL</text>
+
+  <rect x="136" y="138" width="110" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="191" y="158" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">Bash</text>
+
+  <!-- Divider 1 -->
+  <line x1="286" y1="30" x2="286" y2="200" stroke="#1e293b" stroke-width="1.5" />
+
+  <!-- Column 2: ML & Battery Analytics -->
+  <text x="316" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#38bdf8" letter-spacing="1.2">ML &amp; BATTERY ANALYTICS</text>
+  <rect x="316" y="58" width="120" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="376" y="78" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">Scikit-Learn</text>
+
+  <rect x="446" y="58" width="115" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="503" y="78" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">PyTorch</text>
+
+  <rect x="316" y="98" width="120" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="376" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">Pandas / NumPy</text>
+
+  <rect x="446" y="98" width="115" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="503" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">SOH / Capacity</text>
+
+  <rect x="316" y="138" width="245" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="438" y="158" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">Prismatic · Pouch · Cylindrical</text>
+
+  <!-- Divider 2 -->
+  <line x1="594" y1="30" x2="594" y2="200" stroke="#1e293b" stroke-width="1.5" />
+
+  <!-- Column 3: Hardware, DAQ & RF -->
+  <text x="624" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#a78bfa" letter-spacing="1.2">HARDWARE, DAQ &amp; RF</text>
+  <rect x="624" y="58" width="115" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="681" y="78" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">USRP B210</text>
+
+  <rect x="749" y="58" width="115" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="806" y="78" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">HackRF</text>
+
+  <rect x="624" y="98" width="115" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="681" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">Neware Remote</text>
+
+  <rect x="749" y="98" width="115" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="806" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">Pico DAQ</text>
+
+  <rect x="624" y="138" width="240" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="744" y="158" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">Logger Bridge · Serial / TCP</text>
+
+  <!-- Divider 3 -->
+  <line x1="896" y1="30" x2="896" y2="200" stroke="#1e293b" stroke-width="1.5" />
+
+  <!-- Column 4: Web, Security & Infra -->
+  <text x="926" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#f472b6" letter-spacing="1.2">WEB, SECURITY &amp; INFRA</text>
+  <rect x="926" y="58" width="115" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="983" y="78" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">React / Node</text>
+
+  <rect x="1051" y="58" width="115" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="1108" y="78" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">FastAPI</text>
+
+  <rect x="926" y="98" width="240" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="1046" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">Custom Enc / Dec Protocols</text>
+
+  <rect x="926" y="138" width="240" height="30" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="1046" y="158" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#f1f5f9">Docker · NAS · Automation</text>
+</svg>
