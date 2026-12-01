@@ -1,27 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130">
+  <defs>
+    <style>
+      @keyframes growBar1 { from { width: 0; } to { width: 564px; } }
+      @keyframes growBar2 { from { width: 0; } to { width: 360px; } }
+      @keyframes growBar3 { from { width: 0; } to { width: 136px; } }
+      @keyframes growBar4 { from { width: 0; } to { width: 68px; } }
+      .bar1 { animation: growBar1 1.4s ease-out forwards; }
+      .bar2 { animation: growBar2 1.6s ease-out forwards; }
+      .bar3 { animation: growBar3 1.8s ease-out forwards; }
+      .bar4 { animation: growBar4 2.0s ease-out forwards; }
+    </style>
+  </defs>
+
   <rect width="1200" height="130" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5" />
 
   <text x="36" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#94a3b8" letter-spacing="1.2">
     PRIMARY ENGINEERING LANGUAGES
   </text>
 
-  <!-- Progress Bar -->
+  <!-- Animated Progress Bar -->
   <rect x="36" y="54" width="1128" height="14" rx="7" fill="#1e293b" />
-  <rect x="36" y="54" width="699" height="14" rx="7" fill="#5eead4" />
-  <rect x="735" y="54" width="248" height="14" fill="#38bdf8" />
-  <rect x="983" y="54" width="113" height="14" fill="#a78bfa" />
-  <rect x="1096" y="54" width="68" height="14" rx="7" fill="#f472b6" />
+  <rect x="36" y="54" width="564" height="14" rx="7" fill="#38bdf8" class="bar1" />
+  <rect x="600" y="54" width="360" height="14" fill="#5eead4" class="bar2" />
+  <rect x="960" y="54" width="136" height="14" fill="#a78bfa" class="bar3" />
+  <rect x="1096" y="54" width="68" height="14" rx="7" fill="#f472b6" class="bar4" />
 
   <!-- Legend -->
-  <circle cx="44" cy="96" r="5" fill="#5eead4" />
-  <text x="56" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#e2e8f0">Python (ML, DAQ, Protocols) — 62%</text>
+  <circle cx="44" cy="96" r="5" fill="#38bdf8" />
+  <text x="56" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#e2e8f0">JavaScript / TypeScript — 50%</text>
 
-  <circle cx="330" cy="96" r="5" fill="#38bdf8" />
-  <text x="342" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#e2e8f0">JavaScript / Web — 22%</text>
+  <circle cx="320" cy="96" r="5" fill="#5eead4" />
+  <text x="332" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#e2e8f0">Python (Backend &amp; Automation) — 32%</text>
 
-  <circle cx="570" cy="96" r="5" fill="#a78bfa" />
-  <text x="582" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#e2e8f0">C / C++ (Embedded) — 10%</text>
+  <circle cx="620" cy="96" r="5" fill="#a78bfa" />
+  <text x="632" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#e2e8f0">HTML / CSS / UI — 12%</text>
 
-  <circle cx="810" cy="96" r="5" fill="#f472b6" />
-  <text x="822" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#e2e8f0">Shell / SQL / Config — 6%</text>
+  <circle cx="850" cy="96" r="5" fill="#f472b6" />
+  <text x="862" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#e2e8f0">SQL / Shell — 6%</text>
 </svg>

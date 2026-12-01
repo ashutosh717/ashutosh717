@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Ashutosh — Battery Intelligence, ML Systems, Hardware & RF Engineering" width="100%">
+  <img src="assets/header.svg" alt="Ashutosh — Full-Stack Developer" width="100%">
 </p>
 
 <p align="center">
@@ -12,12 +12,11 @@
 
 ### 👨‍💻 About
 
-- 🔋 **Battery Intelligence & ML Engineer** building end-to-end cell analytics for **Prismatic, Pouch, and Cylindrical** cells
-- 🧠 Designing **SOH, Capacity Extraction, and IR Calculation** pipelines across multi-chemistry datasets (`206Ah Prismatic`, `Gotion`, `32140 Cylindrical`)
-- 📡 **Hardware-in-the-Loop & RF** — working with **USRP B210**, **HackRF**, **Pico DAQ**, and **Neware** remote testbench automation
-- 🔐 **Protocol & Security Engineering** — custom encryption/decryption protocols for cylindrical cell data & firmware tooling
-- ⚡ **Telemetry & Bridges** — real-time data acquisition (`Logger_bridge`) and power/quota management systems
-- 🌐 **Full-Stack & Client Tooling** — building production web apps (`ThinkClock`, `TechLanz Testing App`) and automated client configuration scripts
+- 💻 **Full-Stack Developer** crafting end-to-end web applications, interactive dashboards, and scalable backend services
+- ⚡ Building responsive frontends with **React, Next.js, JavaScript/TypeScript** and fast APIs with **Node.js & Python (FastAPI)**
+- 📊 Engineering **real-time telemetry dashboards, data pipelines, and testing portals** (`ThinkClock`, `TechLanz Testing App`, `Logger Bridge`)
+- 🔐 Designing **secure encryption/decryption tooling & client configuration workflows** (`AfterMotors`, `Enc-Dec Protocols`)
+- ⚙️ Automating **quota management, remote service orchestration, and developer CLI utilities** (`Power Quota Manager`, `Neware Remote`)
 - 📫 Reach me — **ashutosh@thinkclock.com**
 
 ---
@@ -32,14 +31,14 @@
 
 ### 🚀 Featured Work
 
-| System | What it does |
+| Project | What it does |
 | --- | --- |
-| **Prismatic & Gotion Cell ML Models** | End-to-end machine learning pipelines for battery state-of-health (SOH), capacity estimation, and degradation modeling across prismatic and pouch cells |
-| **IR & Capacity Extraction Suite** | Automated internal resistance (IR) calculation and capacity extraction tooling for high-throughput cell testing (`206Ah`, `32140`) |
-| **Neware Remote & Logger Bridge** | Hardware-software bridge for remote Neware cycler control, real-time DAQ ingestion, and structured telemetry logging |
-| **Cell Encryption & Decryption Protocol** | Custom cryptographic protocol and CLI/GUI decryption tools (`AfterMotors`, `Cylindrical Cells`) for secure cell configuration and data integrity |
-| **USRP B210 & HackRF SDR Tooling** | Software-defined radio signal capture, analysis, and RF experimentation workflows |
-| **ThinkClock & TechLanz Testing App** | Full-stack web platforms and testing dashboards for battery diagnostics, client cell configuration, and power quota management |
+| **ThinkClock Web Platform** | Full-stack web application and interactive product experience built with modern JavaScript, responsive UI, and backend API integrations |
+| **TechLanz Testing App** | End-to-end testing dashboard and workflow management portal for tracking, running, and visualizing test operations |
+| **Power Quota Manager** | Backend service and automation tool for managing, enforcing, and monitoring resource & power quotas |
+| **Logger Bridge & Remote Orchestration** | Real-time data ingestion bridge and remote control interface (`Neware Remote`) connecting test systems to structured storage |
+| **Encryption & Decryption Suite** | Custom security protocol and decryption tools (`AfterMotors`, `Enc-Dec Protocol`) for protecting client payloads and configurations |
+| **Client Configuration Automation** | Automated scripting and tooling suite for generating, validating, and deploying client-specific configurations |
 
 ---
 
@@ -55,13 +54,6 @@
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=ashutosh717&theme=tokyonight&hide_border=true" />
 </p>
 -->
-
----
-
-### 🏆 Highlights
-
-- Built production ML and analytics pipelines spanning **Prismatic, Pouch, and Cylindrical** EV battery cells
-- Bridged **hardware testbenches (Neware, Pico DAQ, USRP B210, HackRF)** with automated Python & Web dashboards
 
 ---
 
