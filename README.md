@@ -45,7 +45,7 @@
 <img src="assets/sec-stats.svg" alt="Languages" width="100%">
 
 <p align="center">
-  <img src="assets/langs.svg" alt="Primary engineering languages" width="100%">
+  <img src="assets/langs.svg?v=2" alt="Primary engineering languages" width="100%">
 </p>
 
 <br>

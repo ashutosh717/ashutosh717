@@ -1,40 +1,134 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Primary Engineering Languages — Live Graph">
   <defs>
+    <linearGradient id="bgCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32" />
+      <stop offset="60%" stop-color="#5eead4" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="lineStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5eead4" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#a78bfa" />
+    </linearGradient>
+
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+      <animate attributeName="x1" values="-60%;140%" dur="3.2s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="-10%;190%" dur="3.2s" repeatCount="indefinite" />
+    </linearGradient>
+
     <style>
-      @keyframes growBar1 { from { width: 0; } to { width: 564px; } }
-      @keyframes growBar2 { from { width: 0; } to { width: 360px; } }
-      @keyframes growBar3 { from { width: 0; } to { width: 136px; } }
-      @keyframes growBar4 { from { width: 0; } to { width: 68px; } }
-      .bar1 { animation: growBar1 1.4s ease-out forwards; }
-      .bar2 { animation: growBar2 1.6s ease-out forwards; }
-      .bar3 { animation: growBar3 1.8s ease-out forwards; }
-      .bar4 { animation: growBar4 2.0s ease-out forwards; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes barBreath1 {
+        0%, 100% { width: 290px; }
+        50% { width: 304px; }
+      }
+      @keyframes barBreath2 {
+        0%, 100% { width: 192px; }
+        50% { width: 204px; }
+      }
+      @keyframes barBreath3 {
+        0%, 100% { width: 84px; }
+        50% { width: 92px; }
+      }
+      @keyframes barBreath4 {
+        0%, 100% { width: 48px; }
+        50% { width: 54px; }
+      }
+      .p-dot { animation: pulseDot 2s ease-in-out infinite; }
+      .b1 { animation: barBreath1 4.2s ease-in-out infinite; }
+      .b2 { animation: barBreath2 3.8s ease-in-out infinite; }
+      .b3 { animation: barBreath3 3.4s ease-in-out infinite; }
+      .b4 { animation: barBreath4 3.0s ease-in-out infinite; }
     </style>
   </defs>
 
-  <rect width="1200" height="130" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5" />
+  <!-- Card Background -->
+  <rect width="1200" height="220" rx="14" fill="url(#bgCard)" stroke="#1e293b" stroke-width="1.5" />
 
-  <text x="36" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#94a3b8" letter-spacing="1.2">
+  <!-- Left Panel: Animated Language Bars -->
+  <circle cx="40" cy="34" r="4" fill="#5eead4" class="p-dot" />
+  <text x="52" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#94a3b8" letter-spacing="1.2">
     PRIMARY ENGINEERING LANGUAGES
   </text>
 
-  <!-- Animated Progress Bar -->
-  <rect x="36" y="54" width="1128" height="14" rx="7" fill="#1e293b" />
-  <rect x="36" y="54" width="564" height="14" rx="7" fill="#38bdf8" class="bar1" />
-  <rect x="600" y="54" width="360" height="14" fill="#5eead4" class="bar2" />
-  <rect x="960" y="54" width="136" height="14" fill="#a78bfa" class="bar3" />
-  <rect x="1096" y="54" width="68" height="14" rx="7" fill="#f472b6" class="bar4" />
+  <!-- Row 1: JS / TS 50% -->
+  <text x="36" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#e2e8f0">JavaScript / TypeScript</text>
+  <text x="530" y="72" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#38bdf8">50%</text>
+  <rect x="210" y="61" width="275" height="11" rx="5.5" fill="#1e293b" />
+  <rect x="210" y="61" width="290" height="11" rx="5.5" fill="#38bdf8" class="b1" />
+  <rect x="210" y="61" width="290" height="11" rx="5.5" fill="url(#sweep)" class="b1" />
 
-  <!-- Legend -->
-  <circle cx="44" cy="96" r="5" fill="#38bdf8" />
-  <text x="56" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#e2e8f0">JavaScript / TypeScript — 50%</text>
+  <!-- Row 2: Python 32% -->
+  <text x="36" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#e2e8f0">Python (Backend &amp; APIs)</text>
+  <text x="530" y="108" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#5eead4">32%</text>
+  <rect x="210" y="97" width="275" height="11" rx="5.5" fill="#1e293b" />
+  <rect x="210" y="97" width="192" height="11" rx="5.5" fill="#5eead4" class="b2" />
+  <rect x="210" y="97" width="192" height="11" rx="5.5" fill="url(#sweep)" class="b2" />
 
-  <circle cx="320" cy="96" r="5" fill="#5eead4" />
-  <text x="332" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#e2e8f0">Python (Backend &amp; Automation) — 32%</text>
+  <!-- Row 3: HTML / CSS / UI 12% -->
+  <text x="36" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#e2e8f0">HTML / CSS / Tailwind</text>
+  <text x="530" y="144" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#a78bfa">12%</text>
+  <rect x="210" y="133" width="275" height="11" rx="5.5" fill="#1e293b" />
+  <rect x="210" y="133" width="84" height="11" rx="5.5" fill="#a78bfa" class="b3" />
+  <rect x="210" y="133" width="84" height="11" rx="5.5" fill="url(#sweep)" class="b3" />
 
-  <circle cx="620" cy="96" r="5" fill="#a78bfa" />
-  <text x="632" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#e2e8f0">HTML / CSS / UI — 12%</text>
+  <!-- Row 4: SQL / Shell 6% -->
+  <text x="36" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#e2e8f0">SQL / Shell / Config</text>
+  <text x="530" y="180" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f472b6">6%</text>
+  <rect x="210" y="169" width="275" height="11" rx="5.5" fill="#1e293b" />
+  <rect x="210" y="169" width="48" height="11" rx="5.5" fill="#f472b6" class="b4" />
+  <rect x="210" y="169" width="48" height="11" rx="5.5" fill="url(#sweep)" class="b4" />
 
-  <circle cx="850" cy="96" r="5" fill="#f472b6" />
-  <text x="862" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#e2e8f0">SQL / Shell — 6%</text>
+  <!-- Vertical Divider -->
+  <line x1="575" y1="26" x2="575" y2="194" stroke="#1e293b" stroke-width="1.5" />
+
+  <!-- Right Panel: Live Animated Activity Curve -->
+  <circle cx="614" cy="34" r="4" fill="#38bdf8" class="p-dot" />
+  <text x="626" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#94a3b8" letter-spacing="1.2">
+    FULL-STACK VELOCITY
+  </text>
+  <text x="1160" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#5eead4">
+    LIVE STREAM
+  </text>
+
+  <!-- Subtle Horizontal Grid Lines -->
+  <line x1="610" y1="70" x2="1160" y2="70" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4" />
+  <line x1="610" y1="110" x2="1160" y2="110" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4" />
+  <line x1="610" y1="150" x2="1160" y2="150" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4" />
+  <line x1="610" y1="186" x2="1160" y2="186" stroke="#1e293b" stroke-width="1.5" />
+
+  <!-- Area Under Curve -->
+  <path d="M 610 162 C 660 158, 685 112, 735 116 C 785 120, 810 82, 865 86 C 915 90, 945 126, 995 104 C 1045 82, 1095 62, 1160 68 L 1160 186 L 610 186 Z"
+        fill="url(#areaGrad)" />
+
+  <!-- Main Curve -->
+  <path id="velCurve"
+        d="M 610 162 C 660 158, 685 112, 735 116 C 785 120, 810 82, 865 86 C 915 90, 945 126, 995 104 C 1045 82, 1095 62, 1160 68"
+        fill="none" stroke="url(#lineStroke)" stroke-width="2.8" stroke-linecap="round" />
+
+  <!-- Static Milestone Nodes -->
+  <circle cx="735" cy="116" r="4" fill="#0b1120" stroke="#5eead4" stroke-width="2" />
+  <circle cx="865" cy="86" r="4" fill="#0b1120" stroke="#38bdf8" stroke-width="2" />
+  <circle cx="995" cy="104" r="4" fill="#0b1120" stroke="#38bdf8" stroke-width="2" />
+  <circle cx="1160" cy="68" r="4" fill="#0b1120" stroke="#a78bfa" stroke-width="2" />
+
+  <!-- Live Traveling Signal Orb along the Curve -->
+  <circle r="7" fill="#5eead4" opacity="0.28">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M 610 162 C 660 158, 685 112, 735 116 C 785 120, 810 82, 865 86 C 915 90, 945 126, 995 104 C 1045 82, 1095 62, 1160 68" />
+  </circle>
+  <circle r="3.5" fill="#f8fafc">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M 610 162 C 660 158, 685 112, 735 116 C 785 120, 810 82, 865 86 C 915 90, 945 126, 995 104 C 1045 82, 1095 62, 1160 68" />
+  </circle>
 </svg>
