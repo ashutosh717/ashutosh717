@@ -34,10 +34,10 @@
 | Project | Stack & Impact |
 | --- | --- |
 | **ThinkClock Company Website** | Full-stack company web platform with decoupled **Frontend + Backend** architecture, **Alembic** database migrations, REST APIs, and automated test suites |
-| **[FlashTest Frontend (UK EV Testing)](https://github.com/ThinkClock-Battery-Labs/flashtest-frontend)** | UK EV battery testing web application built with **React 19, TypeScript, Vite, Tailwind CSS, Framer Motion, Leaflet, Zod**, and **Firebase** |
+| **FlashTest Website (UK EV Testing)** | UK EV battery testing web application built with **React 19, TypeScript, Vite, Tailwind CSS, Framer Motion, Leaflet, Zod**, and **Firebase** |
 | **Firebase Hosting & Cloud Deployments** | Production hosting pipelines, environment routing, authentication integration, and zero-downtime SPA deployments via **Firebase** |
-| **Cycler Testing Platform** | Full-stack cycler testing & remote orchestration suite (`Neware Remote`, `TechLanz Testing App`, `Logger Bridge`, `Power Quota Manager`) |
-| **Cylindrical Cell Platform (`BatteryScope`)** | Cross-platform **Electron + React + Vite + Tailwind + Python** application with **Firebase Hosting**, **Playwright E2E** tests, and automated Windows installers |
+| **Cycler Testing Platform** | Full-stack cycler testing application for client & remote orchestration suite |
+| **Cylindrical/Prismatic Cell Platform/Electron Application (`BatteryScope`)** | Cross-platform **Electron + React + Vite + Tailwind + Python** application with **Firebase Hosting**, **Playwright E2E** tests, and automated Windows installers |
 | **Security & Client Automation Suite** | Custom payload **Encryption/Decryption** protocols (`AfterMotors`, `Enc-Dec Protocol`) and automated client configuration tooling |
 
 <br>
