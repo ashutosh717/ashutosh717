@@ -12,11 +12,11 @@
 
 ### 👨‍💻 About
 
-- 💻 **Full-Stack Developer** crafting end-to-end web applications, interactive dashboards, and scalable backend services
-- ⚡ Building responsive frontends with **React, Next.js, JavaScript/TypeScript** and fast APIs with **Node.js & Python (FastAPI)**
-- 📊 Engineering **real-time telemetry dashboards, data pipelines, and testing portals** (`ThinkClock`, `TechLanz Testing App`, `Logger Bridge`)
-- 🔐 Designing **secure encryption/decryption tooling & client configuration workflows** (`AfterMotors`, `Enc-Dec Protocols`)
-- ⚙️ Automating **quota management, remote service orchestration, and developer CLI utilities** (`Power Quota Manager`, `Neware Remote`)
+- 💻 **Full-Stack Developer** building production web platforms, desktop apps, and scalable backend services
+- ⚡ Architecting modern frontends with **React 19, TypeScript, Vite, Tailwind CSS, and Framer Motion** alongside **Node.js & Python (FastAPI)** APIs
+- 🔥 Shipping & managing cloud deployments on **Firebase Hosting** with **Alembic/PostgreSQL**, auth flows, and automated E2E testing (**Playwright**)
+- 🧪 Engineering **EV & Cycler Testing Platforms** — interactive dashboards, real-time test orchestration, and data bridges
+- 🔐 Building **encryption/decryption tooling**, quota managers, and cross-platform **Electron** desktop applications
 - 📫 Reach me — **ashutosh@thinkclock.com**
 
 ---
@@ -31,14 +31,14 @@
 
 ### 🚀 Featured Work
 
-| Project | What it does |
+| Project | Stack & Impact |
 | --- | --- |
-| **ThinkClock Web Platform** | Full-stack web application and interactive product experience built with modern JavaScript, responsive UI, and backend API integrations |
-| **TechLanz Testing App** | End-to-end testing dashboard and workflow management portal for tracking, running, and visualizing test operations |
-| **Power Quota Manager** | Backend service and automation tool for managing, enforcing, and monitoring resource & power quotas |
-| **Logger Bridge & Remote Orchestration** | Real-time data ingestion bridge and remote control interface (`Neware Remote`) connecting test systems to structured storage |
-| **Encryption & Decryption Suite** | Custom security protocol and decryption tools (`AfterMotors`, `Enc-Dec Protocol`) for protecting client payloads and configurations |
-| **Client Configuration Automation** | Automated scripting and tooling suite for generating, validating, and deploying client-specific configurations |
+| **ThinkClock Company Website** | Full-stack company web platform with decoupled **Frontend + Backend** architecture, **Alembic** database migrations, REST APIs, and automated test suites |
+| **[FlashTest Frontend (UK EV Testing)](https://github.com/ThinkClock-Battery-Labs/flashtest-frontend)** | UK EV battery testing web application built with **React 19, TypeScript, Vite, Tailwind CSS, Framer Motion, Leaflet, Zod**, and **Firebase** |
+| **Firebase Hosting & Cloud Deployments** | Production hosting pipelines, environment routing, authentication integration, and zero-downtime static/SPA deployments via **Firebase** |
+| **Cycler Testing Platform** | Full-stack cycler testing & remote orchestration suite (`Neware Remote`, `TechLanz Testing App`, `Logger Bridge`, `Power Quota Manager`) |
+| **Cylindrical Cell Platform (`BatteryScope`)** | Cross-platform **Electron + React + Vite + Tailwind + Python** application with **Firebase Hosting**, **Playwright E2E** tests, and automated Windows installers |
+| **Security & Client Automation Suite** | Custom payload **Encryption/Decryption** protocols (`AfterMotors`, `Enc-Dec Protocol`) and automated client configuration tooling |
 
 ---
 
