@@ -10,19 +10,20 @@
       .node-pulse { animation: pulseNode 2s ease-in-out infinite; }
     </style>
   </defs>
+  <rect x="0.5" y="0.5" width="1199" height="43" rx="10" fill="#0f172a" stroke="#1e293b" />
   <!-- Animated Code/Branch Icon -->
-  <rect x="2" y="7" width="30" height="30" rx="7" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
-  <circle cx="13" cy="16" r="2.2" fill="#a78bfa" />
-  <circle cx="13" cy="28" r="2.2" fill="#a78bfa" />
-  <circle cx="22" cy="22" r="2.2" fill="#5eead4" class="node-pulse" />
-  <path d="M 13 18.2 L 13 25.8 M 13 22 C 16 22, 18 22, 19.8 22" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" />
+  <rect x="10" y="7" width="30" height="30" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <circle cx="21" cy="16" r="2.2" fill="#a78bfa" />
+  <circle cx="21" cy="28" r="2.2" fill="#a78bfa" />
+  <circle cx="30" cy="22" r="2.2" fill="#5eead4" class="node-pulse" />
+  <path d="M 21 18.2 L 21 25.8 M 21 22 C 24 22, 26 22, 27.8 22" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" />
 
   <!-- Title -->
-  <text x="44" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#f8fafc" letter-spacing="-0.3">
+  <text x="52" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#f8fafc" letter-spacing="-0.3">
     Featured Work
   </text>
-  <text x="196" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748b" letter-spacing="1">
+  <text x="200" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" letter-spacing="1">
     // PRODUCTION SYSTEMS
   </text>
-  <line x1="364" y1="22" x2="1200" y2="22" stroke="url(#lineGrad)" stroke-width="1.5" />
+  <line x1="370" y1="22" x2="1182" y2="22" stroke="url(#lineGrad)" stroke-width="1.5" />
 </svg>

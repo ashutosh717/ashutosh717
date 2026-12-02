@@ -10,7 +10,7 @@
 
 <br>
 
-<img src="assets/sec-about.svg" alt="About" width="100%">
+<img src="assets/sec-about.svg?v=2" alt="About" width="100%">
 
 - **Full-Stack Developer** building production web platforms, desktop applications, and backend services
 - Frontend architecture with **React 19, TypeScript, Vite, Tailwind CSS, and Framer Motion** paired with **Node.js & Python (FastAPI)** APIs
@@ -21,7 +21,7 @@
 
 <br>
 
-<img src="assets/sec-stack.svg" alt="Tech Stack" width="100%">
+<img src="assets/sec-stack.svg?v=2" alt="Tech Stack" width="100%">
 
 <p align="center">
   <img src="assets/stack.svg" alt="Tech stack" width="100%">
@@ -29,7 +29,7 @@
 
 <br>
 
-<img src="assets/sec-work.svg" alt="Featured Work" width="100%">
+<img src="assets/sec-work.svg?v=2" alt="Featured Work" width="100%">
 
 | Project | Stack & Impact |
 | --- | --- |
@@ -42,7 +42,7 @@
 
 <br>
 
-<img src="assets/sec-stats.svg" alt="Languages" width="100%">
+<img src="assets/sec-stats.svg?v=2" alt="Languages" width="100%">
 
 <p align="center">
   <img src="assets/langs.svg?v=2" alt="Primary engineering languages" width="100%">
@@ -50,7 +50,7 @@
 
 <br>
 
-<img src="assets/sec-connect.svg" alt="Connect" width="100%">
+<img src="assets/sec-connect.svg?v=2" alt="Connect" width="100%">
 
 <p align="center">
   <a href="https://github.com/ashutosh717"><img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=5eead4" alt="GitHub" /></a>
@@ -58,5 +58,5 @@
 </p>
 
 <p align="center">
-  <img src="assets/footer.svg" alt="Thankyou — Bangalore, India" width="100%">
+  <img src="assets/footer.svg?v=2" alt="Thankyou — Bangalore, India" width="100%">
 </p>
