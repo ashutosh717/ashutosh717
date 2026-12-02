@@ -56,3 +56,9 @@
   <a href="https://github.com/ashutosh717"><img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=5eead4" alt="GitHub" /></a>
   <a href="mailto:ashutosh@thinkclock.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
 </p>
+
+<br>
+
+<p align="center">
+  <img src="assets/footer.svg" alt="thanks for stopping by — bangalore, india" width="100%">
+</p>
