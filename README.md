@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Ashutosh — Full-Stack Developer" width="100%">
+  <img src="assets/header.svg?v=2" alt="Ashutosh — Full-Stack Developer" width="100%">
 </p>
 
 <p align="center">
@@ -55,4 +55,8 @@
 <p align="center">
   <a href="https://github.com/ashutosh717"><img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=5eead4" alt="GitHub" /></a>
   <a href="mailto:ashutosh@thinkclock.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" alt="Thankyou — Bangalore, India" width="100%">
 </p>
